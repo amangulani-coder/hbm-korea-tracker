@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T19:12:10Z",
+  "generated_at": "2026-12-09T21:54:15Z",
   "brief": {
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChpnkHPR9p1zv1sbUdVUg, path: /v1/messages, type: invalid_request_error)",
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chrtv6YHikDTY6kremwyy, path: /v1/messages, type: invalid_request_error)",
     "headline": "Synthesis unavailable",
     "summary": "Raw data still available below."
   },
   "data": {
-    "as_of": "2026-12-08T19:12:10Z",
+    "as_of": "2026-12-09T21:54:15Z",
     "quotes": {
       "primary": {
         "005930.KS": {
@@ -117,7 +117,7 @@
     "filings": [],
     "memory": {
       "source": "stub",
-      "as_of": "2026-12-08T19:12:10.203134+00:00",
+      "as_of": "2026-12-09T21:54:15.508182+00:00",
       "note": "No structured memory spot feed wired. Pricing context will be extracted from news flow by the synthesizer. Drop a JSON file at docs/data/memory_manual.json to override (keys: ddr5_8gb, ddr4_8gb, nand_512gb, hbm3e_premium, dxi_index, with values + as_of).",
       "metrics": {}
     }
